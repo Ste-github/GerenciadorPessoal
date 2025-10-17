@@ -1,0 +1,2 @@
+C:\Users\stefany.cbarbosa\source\repos\GerenciadorPessoal\GerenciadorPessoal\obj\Debug\GerenciadorPessoal.csproj.AssemblyReference.cache
+C:\Users\stefany.cbarbosa\source\repos\GerenciadorPessoal\GerenciadorPessoal\obj\Debug\GerenciadorPessoal.csproj.CoreCompileInputs.cache
